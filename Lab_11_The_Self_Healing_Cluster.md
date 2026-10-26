@@ -5,6 +5,8 @@
 **Due:** April 18, 2027  
 **Value:** 100 points
 
+**Starter repository:** [Open the Spring 2027 starter](https://github.com/cwillpinto/cs411-spring2027-lab11-the-self-healing-cluster)
+
 ## Purpose
 
 Deploy the supplied nginx HTTP service to Kubernetes with a Deployment and Service. Delete one pod, observe reconciliation, and show that the stable Service continues to route to Ready replacements.

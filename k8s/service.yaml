@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cs411-web
+spec:
+  selector:
+    app: cs411-wrong # TODO: match the Deployment pod label
+  ports:
+    - port: 80
+      targetPort: 80

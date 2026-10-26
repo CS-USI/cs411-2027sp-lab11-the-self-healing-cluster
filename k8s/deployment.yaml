@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cs411-web
+spec:
+  replicas: 1 # TODO: desired replica count is three
+  selector:
+    matchLabels:
+      app: cs411-web
+  template:
+    metadata:
+      labels:
+        app: cs411-web
+    spec:
+      containers:
+        - name: web
+          image: nginx:alpine
+          ports:
+            - containerPort: 80
+          # TODO: add readinessProbe and livenessProbe for GET / on port 80.

@@ -9,7 +9,7 @@
 
 ## Purpose
 
-Deploy the supplied nginx HTTP service to Kubernetes with a Deployment and Service. Delete one pod, observe reconciliation, and show that the stable Service continues to route to Ready replacements.
+Deploy the included nginx HTTP service to Kubernetes with a Deployment and Service. Delete one pod, observe reconciliation, and show that the stable Service continues to route to Ready replacements.
 
 ## Learning objectives
 
@@ -25,7 +25,7 @@ Deploy the supplied nginx HTTP service to Kubernetes with a Deployment and Servi
 
 ## Part A Repair the manifests (30 points)
 
-Diagnose the supplied broken YAML.
+Diagnose the included broken YAML.
 
 - In `Lab11_Analysis.md` or PDF, identify why the starter Service has no endpoints and why one pod does not meet the desired availability target.
 - Set three desired replicas and make the Service selector match the Deployment pod labels. Preserve the Deployment's own selector-to-template match.

@@ -1,4 +1,4 @@
-"""Offline structural checks; live recovery still requires a cluster."""
+# Offline structural checks; live recovery still requires a cluster.
 from pathlib import Path
 import yaml
 
